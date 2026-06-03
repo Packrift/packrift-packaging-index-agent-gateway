@@ -1,0 +1,42 @@
+{
+  "linkset": [
+    {
+      "anchor": "https://packrift-packaging-index-agent-gateway.vercel.app/",
+      "service-desc": [
+        {
+          "href": "https://packrift-packaging-index-agent-gateway.vercel.app/openapi.json",
+          "type": "application/vnd.oai.openapi+json"
+        }
+      ],
+      "alternate": [
+        {
+          "href": "https://packrift-packaging-index-agent-gateway.vercel.app/llms.txt",
+          "type": "text/plain"
+        },
+        {
+          "href": "https://packrift-packaging-index-agent-gateway.vercel.app/llms-full.txt",
+          "type": "text/plain"
+        }
+      ],
+      "author": [
+        {
+          "href": "https://packrift.com/"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://packrift-packaging-index-agent-gateway.vercel.app/agent-manifest.json",
+          "type": "application/json"
+        },
+        {
+          "href": "https://packrift-packaging-index-agent-gateway.vercel.app/auth.md",
+          "type": "text/markdown"
+        },
+        {
+          "href": "https://packrift-packaging-index-agent-gateway.vercel.app/sitemap.xml",
+          "type": "application/xml"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+# Packrift Packaging Index Agent Gateway
+
+Compact no-auth gateway for Packrift's public Packaging Index corpus.
+
+Gateway: https://packrift-packaging-index-agent-gateway.vercel.app/
+Source corpus: https://packrift-packaging-index.pages.dev/
+Packrift source of truth: https://packrift.com/
+
+## Source Corpus
+
+- Packaging Index homepage: https://packrift-packaging-index.pages.dev/
+- Product references: https://packrift-packaging-index.pages.dev/product-reference/
+- Use cases: https://packrift-packaging-index.pages.dev/use-case/
+- Source sitemap: https://packrift-packaging-index.pages.dev/sitemap.xml
+
+## Gateway Files
+
+- Full map: https://packrift-packaging-index-agent-gateway.vercel.app/llms-full.txt
+- Agent Manifest: https://packrift-packaging-index-agent-gateway.vercel.app/agent-manifest.json
+- Well-known Agent Manifest: https://packrift-packaging-index-agent-gateway.vercel.app/.well-known/agent-manifest.json
+- API catalog: https://packrift-packaging-index-agent-gateway.vercel.app/.well-known/api-catalog
+- OpenAPI: https://packrift-packaging-index-agent-gateway.vercel.app/openapi.json
+- Stats: https://packrift-packaging-index-agent-gateway.vercel.app/data/stats.json
+- Samples: https://packrift-packaging-index-agent-gateway.vercel.app/data/sample-pages.json
+- Auth note: https://packrift-packaging-index-agent-gateway.vercel.app/auth.md
+
+## Boundaries
+
+Packrift.com remains the source of truth for current pricing, inventory, specifications, checkout, delivery, freight, and customer-specific data. This gateway does not expose supplier cost, private margin math, customer records, carts, orders, payments, private freight data, private source paths, credentials, passwords, tokens, passkeys, or 2FA details.

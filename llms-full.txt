@@ -1,0 +1,36 @@
+# Packrift Packaging Index Agent Gateway Full Map
+
+This gateway is a compact agent-readable entry point for the already-live Packrift Packaging Index at `https://packrift-packaging-index.pages.dev/`.
+
+The source corpus has 1,000 product-reference pages, 1,000 use-case pages, 3 index pages, `sitemap.xml`, `robots.txt`, and a public IndexNow key file. The gateway exists to expose that corpus through machine-readable metadata without duplicating every source page.
+
+## Gateway URLs
+
+- Homepage: https://packrift-packaging-index-agent-gateway.vercel.app/
+- Sitemap: https://packrift-packaging-index-agent-gateway.vercel.app/sitemap.xml
+- Robots: https://packrift-packaging-index-agent-gateway.vercel.app/robots.txt
+- Agent Manifest: https://packrift-packaging-index-agent-gateway.vercel.app/agent-manifest.json
+- Well-known Agent Manifest: https://packrift-packaging-index-agent-gateway.vercel.app/.well-known/agent-manifest.json
+- API catalog: https://packrift-packaging-index-agent-gateway.vercel.app/.well-known/api-catalog
+- OpenAPI: https://packrift-packaging-index-agent-gateway.vercel.app/openapi.json
+- Stats: https://packrift-packaging-index-agent-gateway.vercel.app/data/stats.json
+- Sample source pages: https://packrift-packaging-index-agent-gateway.vercel.app/data/sample-pages.json
+- Auth note: https://packrift-packaging-index-agent-gateway.vercel.app/auth.md
+
+## Source Corpus URLs
+
+- Cloudflare Packaging Index: https://packrift-packaging-index.pages.dev/
+- Product-reference index: https://packrift-packaging-index.pages.dev/product-reference/
+- Use-case index: https://packrift-packaging-index.pages.dev/use-case/
+- Source sitemap: https://packrift-packaging-index.pages.dev/sitemap.xml
+
+## Packrift Canonical URLs
+
+- Packrift storefront: https://packrift.com/
+- Packrift tools hub: https://packrift.com/pages/tools
+- Packrift agent setup: https://packrift.com/pages/agents
+- Packrift MCP server card: https://packrift.com/.well-known/mcp/server-card.json
+
+## Safe Use
+
+Use this gateway for public corpus discovery and agent-readable routing. Do not use it as proof of live inventory, live price, shipping-rate, delivery-promise, freight-quote, customer-order, payment, supplier-cost, private-margin, or credential data.

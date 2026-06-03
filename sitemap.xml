@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://packrift-packaging-index-agent-gateway.vercel.app/</loc></url>
+  <url><loc>https://packrift-packaging-index-agent-gateway.vercel.app/llms.txt</loc></url>
+  <url><loc>https://packrift-packaging-index-agent-gateway.vercel.app/llms-full.txt</loc></url>
+  <url><loc>https://packrift-packaging-index-agent-gateway.vercel.app/agent-manifest.json</loc></url>
+  <url><loc>https://packrift-packaging-index-agent-gateway.vercel.app/.well-known/agent-manifest.json</loc></url>
+  <url><loc>https://packrift-packaging-index-agent-gateway.vercel.app/.well-known/api-catalog</loc></url>
+  <url><loc>https://packrift-packaging-index-agent-gateway.vercel.app/auth.md</loc></url>
+  <url><loc>https://packrift-packaging-index-agent-gateway.vercel.app/openapi.json</loc></url>
+  <url><loc>https://packrift-packaging-index-agent-gateway.vercel.app/data/stats.json</loc></url>
+  <url><loc>https://packrift-packaging-index-agent-gateway.vercel.app/data/sample-pages.json</loc></url>
+  <url><loc>https://packrift-packaging-index-agent-gateway.vercel.app/b4db1b5f1f7e4c2db5a38f4861677b94.txt</loc></url>
+</urlset>

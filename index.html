@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index, follow">
+  <title>Packrift Packaging Index Agent Gateway</title>
+  <meta name="description" content="A no-auth Packrift gateway for the public Packaging Index corpus: stats, sample pages, agent-readable files, and canonical links into Packrift packaging references.">
+  <link rel="canonical" href="https://packrift-packaging-index-agent-gateway.vercel.app/">
+  <link rel="service-desc" href="/openapi.json" type="application/vnd.oai.openapi+json">
+  <link rel="alternate" href="/llms.txt" type="text/plain">
+  <link rel="alternate" href="/agent-manifest.json" type="application/json">
+  <style>
+    :root { color-scheme: light; --ink:#17201c; --muted:#5d6a64; --line:#dbe5df; --brand:#0b6b54; --bg:#f7faf8; }
+    body { margin:0; font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color:var(--ink); background:var(--bg); line-height:1.55; }
+    header, main, footer { max-width: 980px; margin: 0 auto; padding: 24px; }
+    header { display:flex; gap:16px; align-items:center; justify-content:space-between; border-bottom:1px solid var(--line); }
+    a { color:var(--brand); text-decoration:none; }
+    a:hover { text-decoration:underline; }
+    .brand { font-weight:800; color:var(--ink); }
+    nav { display:flex; flex-wrap:wrap; gap:14px; font-size:14px; }
+    h1 { font-size:44px; line-height:1.08; margin:36px 0 16px; letter-spacing:0; }
+    h2 { font-size:23px; margin:32px 0 10px; }
+    p { max-width:760px; }
+    .lede { font-size:18px; color:var(--muted); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); gap:14px; margin:22px 0; }
+    .panel { background:white; border:1px solid var(--line); border-radius:8px; padding:18px; }
+    ul { padding-left:20px; }
+    code { background:#edf3f0; border-radius:4px; padding:2px 5px; }
+    footer { color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="brand" href="/">Packrift Packaging Index Gateway</a>
+    <nav>
+      <a href="/llms.txt">LLMS</a>
+      <a href="/agent-manifest.json">Agent Manifest</a>
+      <a href="/data/stats.json">Stats</a>
+      <a href="/sitemap.xml">Sitemap</a>
+      <a href="https://packrift-packaging-index.pages.dev/">Packaging Index</a>
+    </nav>
+  </header>
+  <main>
+    <h1>Agent-readable gateway for Packrift's packaging index</h1>
+    <p class="lede">A compact public gateway for Packrift's existing Cloudflare Packaging Index corpus: 1,000 product-reference pages, 1,000 use-case pages, sitemap coverage, and canonical links back to Packrift product and tool pages.</p>
+    <div class="grid">
+      <section class="panel">
+        <h2>Corpus</h2>
+        <p>Source corpus: <a href="https://packrift-packaging-index.pages.dev/">packrift-packaging-index.pages.dev</a>.</p>
+        <p>Current source sitemap: <a href="https://packrift-packaging-index.pages.dev/sitemap.xml">2,003 indexed source URLs</a>.</p>
+      </section>
+      <section class="panel">
+        <h2>Machine-readable files</h2>
+        <ul>
+          <li><a href="/llms.txt">LLMS map</a></li>
+          <li><a href="/openapi.json">OpenAPI</a></li>
+          <li><a href="/.well-known/api-catalog">API catalog</a></li>
+          <li><a href="/auth.md">Auth note</a></li>
+        </ul>
+      </section>
+      <section class="panel">
+        <h2>Boundaries</h2>
+        <p>Packrift.com remains the source of truth for current pricing, inventory, checkout, delivery, freight, and customer-specific workflows.</p>
+      </section>
+    </div>
+    <h2>Canonical Packrift links</h2>
+    <ul>
+      <li><a href="https://packrift.com/">Packrift storefront</a></li>
+      <li><a href="https://packrift.com/pages/tools">Packrift tools hub</a></li>
+      <li><a href="https://packrift.com/pages/agents">Packrift agent setup</a></li>
+      <li><a href="https://packrift.com/.well-known/mcp/server-card.json">Packrift MCP server card</a></li>
+    </ul>
+  </main>
+  <footer>
+    <p>This gateway is an owned public discovery surface. It is not a paid link placement, reciprocal-link scheme, third-party endorsement, live checkout, freight quote, supplier-cost source, margin report, customer record, order system, payment system, or credential source.</p>
+  </footer>
+</body>
+</html>

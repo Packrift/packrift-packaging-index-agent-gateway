@@ -1,0 +1,20 @@
+{
+  "name": "Packrift Packaging Index Agent Gateway Sample Pages",
+  "source_corpus": "https://packrift-packaging-index.pages.dev/",
+  "samples": [
+    {
+      "type": "source_homepage",
+      "url": "https://packrift-packaging-index.pages.dev/"
+    },
+    {
+      "type": "source_product_reference",
+      "url": "https://packrift-packaging-index.pages.dev/product-reference/10x6x6-ect-32-kraft-long-corrugated-boxes-25-bundle",
+      "canonical_packrift_product_url": "https://packrift.com/products/10x6x6-ect-32-kraft-long-corrugated-boxes-25-bundle-industrial-strength"
+    },
+    {
+      "type": "source_use_case",
+      "url": "https://packrift-packaging-index.pages.dev/use-case/10x6x6-ect-32-kraft-long-corrugated-boxes-25-bundle",
+      "canonical_packrift_product_url": "https://packrift.com/products/10x6x6-ect-32-kraft-long-corrugated-boxes-25-bundle-industrial-strength"
+    }
+  ]
+}

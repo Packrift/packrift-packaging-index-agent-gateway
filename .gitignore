@@ -1,0 +1,12 @@
+.DS_Store
+.vercel/
+*.log
+STATUS*.md
+candidate-ledger*.csv
+post-profile*.json
+post-publish*.json
+post_profile*.py
+post_publish*.py
+vercel-*.log
+vercel.json
+swh-*.json

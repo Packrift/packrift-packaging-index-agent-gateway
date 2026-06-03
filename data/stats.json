@@ -1,0 +1,28 @@
+{
+  "name": "Packrift Packaging Index Agent Gateway",
+  "url": "https://packrift-packaging-index-agent-gateway.vercel.app/",
+  "source_corpus": "https://packrift-packaging-index.pages.dev/",
+  "generated_at": "2026-06-03T06:20:00Z",
+  "source_corpus_counts": {
+    "product_reference_pages": 1000,
+    "use_case_pages": 1000,
+    "index_pages": 3,
+    "source_sitemap_urls": 2003
+  },
+  "gateway_counts": {
+    "gateway_sitemap_urls": 11,
+    "machine_readable_support_files": 9,
+    "html_pages": 1
+  },
+  "count_treatment": {
+    "owned_public_url_mentions": 11,
+    "third_party_backlink_surfaces": "Only a verified public third-party listing or archive replay should be counted.",
+    "semrush_visible_referring_domains": "Count only when Semrush readback shows the referring domain.",
+    "bing_visible_linking_pages_domains": "Count only when Bing Webmaster Tools link readback shows link rows/domains."
+  },
+  "boundaries": [
+    "Packrift.com is the source of truth for current price, inventory, checkout, delivery, freight, and customer-specific workflows.",
+    "This gateway does not expose supplier cost, private margin math, customer records, carts, orders, payments, private freight data, private source paths, credentials, passwords, tokens, passkeys, or 2FA details.",
+    "This gateway is an owned public discovery surface, not a paid link placement, reciprocal-link scheme, third-party endorsement, live checkout, or freight quote."
+  ]
+}
